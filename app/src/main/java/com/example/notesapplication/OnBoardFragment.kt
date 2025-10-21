@@ -13,12 +13,18 @@ class OnBoardFragment : Fragment() {
 
     private lateinit var binding: FragmentOnBoardBinding
     private lateinit var adapter: OnBoardAdapter
+    private lateinit var pref: Pref
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
         savedInstanceState: Bundle?
     ): View {
         binding = FragmentOnBoardBinding.inflate(inflater, container, false)
+        pref = Pref(requireContext())
+        if (pref.isOnBoardShown()) {
+            findNavController().navigate(R.id.mainFragment)
+        }
+
         return binding.root
     }
 
@@ -34,6 +40,7 @@ class OnBoardFragment : Fragment() {
     }
 
     private fun onStartBoard() {
+        pref.setOnBoardShown(true)
         findNavController().navigate(R.id.action_onBoardFragment_to_mainFragment)
     }
 
