@@ -1,4 +1,4 @@
-package com.example.notesapplication
+package com.example.notesapplication.data.models
 
 data class OnBoardModel(
     val title: String,
