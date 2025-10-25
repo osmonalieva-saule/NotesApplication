@@ -1,7 +1,8 @@
-package com.example.notesapplication
+package com.example.notesapplication.data.local
 
 import android.content.Context
 import android.content.SharedPreferences
+import com.example.notesapplication.core.AppKey
 
 class Pref(context: Context) {
 

@@ -1,9 +1,10 @@
-package com.example.notesapplication
+package com.example.notesapplication.adapter
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
+import com.example.notesapplication.data.models.OnBoardModel
 import com.example.notesapplication.databinding.ItemOnBoardBinding
 
 class OnBoardAdapter(

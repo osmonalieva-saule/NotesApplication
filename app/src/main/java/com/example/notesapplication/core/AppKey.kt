@@ -1,4 +1,4 @@
-package com.example.notesapplication
+package com.example.notesapplication.core
 
 object AppKey {
     const val PREF_NAME = "pref_name"

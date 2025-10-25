@@ -1,4 +1,4 @@
-package com.example.notesapplication
+package com.example.notesapplication.ui.on_board
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
@@ -6,6 +6,10 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.navigation.fragment.findNavController
+import com.example.notesapplication.adapter.OnBoardAdapter
+import com.example.notesapplication.data.models.OnBoardModel
+import com.example.notesapplication.data.local.Pref
+import com.example.notesapplication.R
 import com.example.notesapplication.databinding.FragmentOnBoardBinding
 
 
